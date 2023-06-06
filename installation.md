@@ -14,7 +14,7 @@ To make a role, click on the roles tab, then create, make a name, description, c
 
 To make an app, click apps, create, then makes an application name, description, and for "Assign a Default Role", choose the role you just made. Make it Active, click save, and copy the API key generated to your clipboard.
 
-### Installing and Using the Client
+### Installing and Starting Up the Client
 
 The Clientside program is this repo, which is a Django Project (`roboprop`) and Django app (`roboprop_client`). To install:
 
