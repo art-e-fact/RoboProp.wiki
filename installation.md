@@ -18,7 +18,7 @@ To make an app, click apps, create, then makes an application name, description,
 
 The Clientside program is this repo, which is a Django Project (`roboprop`) and Django app (`roboprop_client`). To install:
 
-## Development
+### Development
 ```
 git clone git@github.com:art-e-fact/RoboProp.git
 cd RoboProp
@@ -32,6 +32,6 @@ You will then want to rename `example.env` to `.env` and add the location of you
 Start a dev server with `python manage.py runserver` and go to localhost:8000 in the browser.
 If you are making style changes, add the `--watch` flag to the `npx` command so that you do not need to rebuild everytime you make a change.
 
-## Production
+### Production
 
 Coming Soon!
