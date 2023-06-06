@@ -22,6 +22,8 @@ The Clientside program is this repo, which is a Django Project (`roboprop`) and 
 git clone git@github.com:art-e-fact/RoboProp.git
 cd RoboProp
 pip install -r requirements.txt
+npm install
+npx tailwindcss -i ./static/src/input.css -o ./static/src/output.css
 ```
 
 You will then want to rename `example.env` to `.env` and add the location of your fileserver (if local development it will be `http://localhost/api/v2/files`) and the api key you generated above.
