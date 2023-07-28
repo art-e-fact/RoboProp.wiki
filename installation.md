@@ -37,10 +37,7 @@ npm install
 npx tailwindcss -i ./static/src/input.css -o ./static/src/output.css
 ```
 
-You will then want to rename `example.env` to `.env` and add the location of your fileserver (if local development it will be `http://localhost/api/v2/files`) and the api key you generated above.
-
-Start a dev server with `python manage.py runserver` and go to localhost:8000 in the browser.
-If you are making style changes, add the `--watch` flag to the `npx` command so that you do not need to rebuild everytime you make a change.
+You will then want to rename `example.env` to `.env` and add the location of your fileserver (if local development it will be `http://localhost/api/v2/files`) and the api key you generated for the filserver (as above section).
 
 ### Production
 
