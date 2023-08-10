@@ -27,6 +27,7 @@ Once you have Dreamfactory setup, because models can be quite large, we suggest 
 
 The Clientside program is this repo, which is a Django Project (`roboprop`) and Django app (`roboprop_client`). To install:
 
+
 ### Development
 ```
 git clone git@github.com:art-e-fact/RoboProp.git
@@ -38,6 +39,10 @@ npx tailwindcss -i ./static/src/input.css -o ./static/src/output.css
 ```
 
 You will then want to rename `example.env` to `.env` and add the location of your fileserver (if local development it will be `http://localhost/api/v2/files`) and the api key you generated for the filserver (as above section).
+
+#### Install Blender dependency
+To convert BlenderKit models to SDF supported model formats, we need the 3.x LTS Blender installed and available as `blender` on the path.
+You can download Blender from here: https://www.blender.org/download/ 
 
 ### Production
 
