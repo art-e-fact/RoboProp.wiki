@@ -34,6 +34,8 @@ git clone git@github.com:art-e-fact/RoboProp.git
 cd RoboProp
 pip install -r requirements-dev.txt
 pip install -r requirements.txt
+python manage.py makemigrations #should return no changes detected
+python manage.py migrate
 npm install
 npx tailwindcss -i ./static/src/input.css -o ./static/src/output.css
 ```
