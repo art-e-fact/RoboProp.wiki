@@ -1,5 +1,6 @@
 # The Client UI
 
+* [Client UI](./client-ui)
 ## My Models
 
 <img width="1096" alt="Screenshot 2024-01-12 at 14 47 01" src="https://github.com/art-e-fact/RoboProp/assets/68368403/fb2de58e-94f8-4153-94d6-6aae93949ee1">
