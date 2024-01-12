@@ -1,4 +1,4 @@
-* [Client UI](./usage/client-ui)
+* [Client UI](./client-ui)
 
 # Calling and Using Models
 
