@@ -27,6 +27,7 @@ Once you have Dreamfactory setup, because models can be quite large, we suggest 
 
 The Clientside program is this repo, which is a Django Project (`roboprop`) and Django app (`roboprop_client`). To install:
 
+_Required: Python version 3.10.x_
 
 ### Development
 ```
