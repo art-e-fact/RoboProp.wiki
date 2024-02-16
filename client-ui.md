@@ -30,7 +30,7 @@ Allows you to upload your own model (as a zip) to the RoboProp Fileserver. This 
 
 ## Find Models
 
-* This page allows you to search on both Fuel and Blenderkit (Free or Pro if you have a Pro account) for models, and then upload them directly to your RoboProp Server. Blenderkit models will be converted by RoboProp to both object and gltf formats, and will be available for RoboStage (if using), to see and utilise. Click the `+` icon from a search result to add it to RoboProp.
+* This page allows you to search on both Fuel and Blenderkit (Free or Pro if you have a Pro account) for models, and then upload them directly to your RoboProp Server. Blenderkit models will be converted by RoboProp to both object and gltf formats, and an sdf file will also be created ready to be used by Gazebo, and will be available for RoboStage (if using), to see and utilise. Click the `+` icon from a search result to add it to RoboProp.
 * You can also directly search for a Blenderkit model using its Asset Base ID.
 
 ## My Worlds: TODO
