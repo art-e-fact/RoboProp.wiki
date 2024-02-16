@@ -1,5 +1,11 @@
 # Installation and Setup
 
+## Requirements:
+
+* A running instance of DreamFactory OSS (See File Server section below)
+* This Repo (for the Roboprop Client)
+* Redis (Easiest method is to simply run a docker container)
+
 ## Creating Your File Server
 
 At present, We will use the OSS version of [DreamFactory](https://github.com/dreamfactorysoftware/dreamfactory) as the API to serve our models. DreamFactory has a local storage API out of the box, and so by having an instance running on, e.g. EC2 or DigitalOcean, (or just your computer) we will have full access to our models / files via a RESTful API.
@@ -41,7 +47,7 @@ npm install
 npx tailwindcss -i ./static/src/input.css -o ./static/src/output.css
 ```
 
-You will then want to rename `example.env` to `.env` and add the location of your fileserver (if local development it will be `http://localhost/api/v2/files`) and the api key you generated for the filserver (as above section).
+You will then want to rename `example.env` to `.env` and add the location of your fileserver (if local development it will be `http://localhost/api/v2/files`) and the api key you generated for the filserver (as above section). You should also set the redis location if different from the default set out in `example.env`
 
 
 #### Blenderkit Pro
