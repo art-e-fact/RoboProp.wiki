@@ -43,15 +43,12 @@ npx tailwindcss -i ./static/src/input.css -o ./static/src/output.css
 
 You will then want to rename `example.env` to `.env` and add the location of your fileserver (if local development it will be `http://localhost/api/v2/files`) and the api key you generated for the filserver (as above section).
 
-#### Install Blender dependency
-To convert BlenderKit models to SDF supported model formats, we need the 3.x LTS Blender installed and available as `blender` on the path.
-You can download Blender from here: https://www.blender.org/download/
 
 #### Blenderkit Pro
 
 If you have a subscription to Blenderkit and wish to use "paid" models when searching Roboprop, add your API key to `.env` with the variable `BLENDERKIT_PRO_API_KEY`
 
-You can get your API key by adding Blenderkit to Blender as an addon, and then copying the Api key from the Blenderkit add on settings page. 
+You can get your API key by adding Blenderkit to Blender as an addon, and then copying the Api key from the Blenderkit add on settings page. Alternatively you can log into blenderkit.com and go to you "Account" page
 
 ### Production
 
